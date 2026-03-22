@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="18dp"
+    tools:context=".SmsActivity">
+
+    <TextView
+        android:id="@+id/tvSmsTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="SMS Notifications"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="18dp"/>
+
+    <TextView
+        android:id="@+id/tvSmsInfo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Allow SMS permission to receive a text when you reach your goal weight. If you deny permission, the app will still work, but no texts will be sent."
+        app:layout_constraintTop_toBottomOf="@id/tvSmsTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="14dp"/>
+
+    <Button
+        android:id="@+id/btnRequestSms"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Request SMS Permission"
+        app:layout_constraintTop_toBottomOf="@id/tvSmsInfo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="18dp"/>
+
+    <TextView
+        android:id="@+id/tvPermissionStatus"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Permission Status: Unknown"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/btnRequestSms"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"/>
+
+    <Switch
+        android:id="@+id/switchEnableSms"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Enable goal text notifications"
+        app:layout_constraintTop_toBottomOf="@id/tvPermissionStatus"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="18dp"/>
+
+    <Button
+        android:id="@+id/btnBackHome"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Back to Weights"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="10dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
